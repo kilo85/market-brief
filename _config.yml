@@ -1,0 +1,12 @@
+title: 미국 증시 아침 브리핑
+description: 매일 아침 9시(한국 시간), 지난밤 미국 증시를 정리합니다.
+lang: ko
+theme: minima
+baseurl: "/market-brief"
+url: "https://kilo85.github.io"
+timezone: Asia/Seoul
+permalink: /:year/:month/:day/:title/
+minima:
+  skin: auto
+header_pages:
+  - about.md
